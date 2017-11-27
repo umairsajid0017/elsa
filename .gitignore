@@ -14,3 +14,5 @@ helper
 *.log
 .gradle
 *.log
+config.bat
+node_modules
