@@ -14,5 +14,6 @@ helper
 *.log
 .gradle
 *.log
-config.bat
 node_modules
+!.env.example
+config.bat
